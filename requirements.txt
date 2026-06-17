@@ -1,0 +1,4 @@
+crewai==0.130.0
+litellm==1.74.9
+python-dotenv
+litellm
